@@ -1,4 +1,4 @@
-南京大学本科生毕业论文LaTex模板
+南京大学学士学位论文LaTex模板
 
 [原模板](https://github.com/FengChendian/NJUThesis2021)过于古老，难以维护，且不支持硕士、博士论文。为了模板的可持续发展，现对该项目进行**重构**。
 
