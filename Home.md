@@ -8,7 +8,8 @@
 
 - 2013-2016：https://github.com/Haixing-Hu/nju-thesis
 - 2016-2018：https://github.com/AnyiRao/NJUThesis2018
-- 2018-2021：https://github.com/FengChendian/NJUThesis2021
+- 2018-2020：未知
+- 2020-2021：https://github.com/FengChendian/NJUThesis2021
 - 2021至今：本项目
 
 ## 声明
