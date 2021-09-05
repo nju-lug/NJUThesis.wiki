@@ -6,9 +6,9 @@
 
 ## 历史
 
-- 2013-2018：https://github.com/Haixing-Hu/nju-thesis
-- 2018-2020：https://github.com/AnyiRao/NJUThesis2018
-- 2020-2021：https://github.com/FengChendian/NJUThesis2021
+- 2013-2018：<https://github.com/Haixing-Hu/nju-thesis>
+- 2018-2020：<https://github.com/AnyiRao/NJUThesis2018>
+- 2020-2021：<https://github.com/FengChendian/NJUThesis2021>
 - 2021至今：本项目
 
 ## 声明
