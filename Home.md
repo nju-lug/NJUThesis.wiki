@@ -1,20 +1,18 @@
-南京大学学士学位论文LaTex模板
+# 南京大学学士学位论文 LaTeX 模板
 
-[原模板](https://github.com/FengChendian/NJUThesis2021)过于古老，难以维护，且不支持硕士、博士论文。为了模板的可持续发展，现对该项目进行**重构**。
+欢迎来到 `njuthesis` 的 Wiki！这里提供了对于常见问题的解答。
 
-项目正在积极开发中。
+## 目录
 
-## 历史
+1. [概述](https://github.com/nju-lug/NJUThesis/wiki/概述)
 
-- 2013-2018：<https://github.com/Haixing-Hu/nju-thesis>
-- 2018-2020：<https://github.com/AnyiRao/NJUThesis2018>
-- 2020-2021：<https://github.com/FengChendian/NJUThesis2021>
-- 2021至今：本项目
+1. [安装](https://github.com/nju-lug/NJUThesis/wiki/安装)
 
-## 声明
+    - 安装 TeX 发行版
+    - 安装模板
 
-此模版基于本科生院的论文撰写规范修改，用于生成符合南京大学学位论文排版要求和相应的国家规范、行业标准的学位论文。
+1. [编辑器与编译](https://github.com/nju-lug/NJUThesis/wiki/编辑器与编译)
 
-此模板旨在为同学提供毕业论文书写的方便，如有模板问题或者版权问题，请于GitHub上提出issue。同时由于本科生院每年的文件中对格式的要求**不完全一致**，因此可能出现模板生成的PDF与本科生院要求不完全匹配的情况，请同学们**自行查验PDF文件**的排版格式以避免排版问题。
+1. [字体配置](https://github.com/nju-lug/NJUThesis/wiki/字体配置)
 
-限于精力可能未提供足够详细的使用说明。未尽之处，敬请谅解。
+1. [参与开发](https://github.com/nju-lug/NJUThesis/wiki/参与开发)
